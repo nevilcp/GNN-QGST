@@ -128,7 +128,7 @@ qgst plot runs/single-qubit/full
 - Run metadata in [`src/qgst/run.py`](src/qgst/run.py)
 - Figure generation in [`src/qgst/plotting/`](src/qgst/plotting/)
 
-Local run outputs go under `runs/single-qubit/<run-name>/` or `runs/two-qubit/<run-name>/`. The README tables use the two `full-seed-44` runs. Earlier outputs are kept under each experiment’s `archive/` directory in their original formats. The local draft `report.pdf` documents earlier experiments. Git ignores local runs and the draft report.
+Local run outputs go under `runs/single-qubit/<run-name>/` or `runs/two-qubit/<run-name>/`. The README tables use the two `full-seed-44` runs. Earlier outputs are kept under each experiment’s `archive/` directory in their original formats. Git ignores local runs.
 
 ## Citation and Reuse
 
