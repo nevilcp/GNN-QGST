@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. Include the repository revision and configuration used when citing a result."
+authors:
+  - family-names: "D Sai Durga"
+    given-names: "Rishi"
+  - family-names: "Goyal"
+    given-names: "Dhruv"
+  - family-names: "C Prince"
+    given-names: "Nevil"
+title: "Graph Neural Networks for Quantum Gate Set Tomography"
+type: software
+version: "0.1.0"
+url: "https://github.com/nevilcp/GNN-QGST"
