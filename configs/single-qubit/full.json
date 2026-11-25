@@ -1,0 +1,18 @@
+{
+  "seed": 44,
+  "noise_draws": 64,
+  "circuits": 256,
+  "max_depth": 32,
+  "shots": 10000,
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "physics_weight": 0.001,
+  "variants": [
+    "gnn",
+    "transformer",
+    "no_adaln",
+    "no_curriculum"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "configuration": "full.json",
+  "seed": 44,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "torch": "2.15.0+cu132",
+      "torch-geometric": "2.8.1",
+      "pygsti": "0.10.2",
+      "numpy": "2.4.6",
+      "matplotlib": "3.11.2"
+    },
+    "dataset_sha256": "5c6f1ce6f5d73188e83cc50828561e6d77a829a72c2f775e46de4823740a324e"
+  },
+  "benchmark": {
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch_threads": 2,
+    "batch_size": 32,
+    "warmup_batches": 3,
+    "timing_scope": "model_forward_on_prepared_device_resident_inputs",
+    "summary": {
+      "gnn": {
+        "kl": 0.008542757353113418,
+        "mse": 0.0010755597783981858,
+        "pearson_chi2": 179.67500766755055,
+        "reduced_chi2": 59.89166922251684,
+        "nll_per_shot": 0.9147251851931087,
+        "tvd": 0.03283017692944001,
+        "trainable_parameters": 268038,
+        "circuits_per_second": 18955.795214659647,
+        "test_circuits": 3072
+      },
+      "transformer": {
+        "kl": 0.009689647580258703,
+        "mse": 0.0011315004080396142,
+        "pearson_chi2": 204.15501729853096,
+        "reduced_chi2": 68.05167243284365,
+        "nll_per_shot": 0.915872075420254,
+        "tvd": 0.03532841447648987,
+        "trainable_parameters": 848710,
+        "circuits_per_second": 35626.6835748478,
+        "test_circuits": 3072
+      },
+      "no_spatial": {
+        "kl": 0.009219266125849291,
+        "mse": 0.0011065989974596382,
+        "pearson_chi2": 205.31265428253298,
+        "reduced_chi2": 68.43755142751098,
+        "nll_per_shot": 0.9154016939658446,
+        "tvd": 0.033849816155997706,
+        "trainable_parameters": 268038,
+        "circuits_per_second": 18926.705585936783,
+        "test_circuits": 3072
+      },
+      "no_adaln": {
+        "kl": 0.01022221539498444,
+        "mse": 0.0013620870290716432,
+        "pearson_chi2": 208.44784774485603,
+        "reduced_chi2": 69.482615914952,
+        "nll_per_shot": 0.9164046432349798,
+        "tvd": 0.03667928231624575,
+        "trainable_parameters": 167046,
+        "circuits_per_second": 22219.540578296695,
+        "test_circuits": 3072
+      },
+      "no_curriculum": {
+        "kl": 0.0036183230915859746,
+        "mse": 0.00027965797555234127,
+        "pearson_chi2": 1455606793746.9497,
+        "reduced_chi2": 485202264582.3166,
+        "nll_per_shot": 0.9098007509315814,
+        "tvd": 0.02058890843336719,
+        "trainable_parameters": 268038,
+        "circuits_per_second": 18402.226229106745,
+        "test_circuits": 3072
+      }
+    },
+    "physics_references": {
+      "ideal": {
+        "kl": 0.7832691713757031,
+        "mse": 0.0024253891422526042,
+        "pearson_chi2": 1.0015458806129736e+17,
+        "reduced_chi2": 3.3384862687099124e+16,
+        "nll_per_shot": 1.6894515992156978,
+        "tvd": 0.05055042317708331
+      },
+      "injected": {
+        "kl": 0.00014011436423772757,
+        "mse": 1.3250446424884332e-05,
+        "pearson_chi2": 2.7939938498170345,
+        "reduced_chi2": 0.9313312832723445,
+        "nll_per_shot": 0.9063225422042329,
+        "tvd": 0.005010943972947512
+      }
+    }
+  }
+}

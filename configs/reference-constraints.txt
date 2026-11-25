@@ -1,0 +1,6 @@
+# Direct dependencies for the CUDA reference runs
+matplotlib==3.11.2
+numpy==2.4.6
+pygsti==0.10.2
+torch==2.15.0+cu132
+torch-geometric==2.8.1
